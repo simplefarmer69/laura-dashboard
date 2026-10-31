@@ -3,7 +3,7 @@ import { LAUNCHPAD } from "@/lib/launchpad/contracts";
 
 /**
  * Launcher image + metadata surface, reverse-engineered from the official
- * stonkbrokers.cash client bundle:
+ * stonkbrokers.io client bundle:
  *  - POST /api/launcher/token-image      raw image bytes -> { ok, imageHash }
  *  - POST /api/safe-launch/token-logo    creator-signed logo attach
  *  - POST /api/safe-launch/token-profile creator-signed X/website/telegram links
@@ -11,7 +11,7 @@ import { LAUNCHPAD } from "@/lib/launchpad/contracts";
  * with the swarm wallet after a deploy confirms.
  */
 
-const SITE = "https://www.stonkbrokers.cash";
+const SITE = "https://stonkbrokers.io";
 
 /** Uploads logo bytes; returns the content-addressed imageHash. Retries like the site client. */
 export async function uploadTokenImage(bytes: Buffer, contentType = "image/webp"): Promise<string> {

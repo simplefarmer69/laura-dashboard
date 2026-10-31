@@ -56,7 +56,7 @@ creator-fee earnings):
 
 - Token: `$STONKBROKER` at `0xe934e36a439c94017b64a3fece66af12099abf50` on
   **Robinhood Chain (id 4663)**. RPC `https://rpc.mainnet.chain.robinhood.com`,
-  explorer `https://robinhoodchain.blockscout.com`. Site `https://www.stonkbrokers.cash`.
+  explorer `https://robinhoodchain.blockscout.com`. Site `https://stonkbrokers.io`.
 - 4444 StonkBroker NFTs, each an ERC-6551 wallet. Activation is paid in $STONKBROKER
   (50% of every activation fee burns); selling/transferring clears activation.
 

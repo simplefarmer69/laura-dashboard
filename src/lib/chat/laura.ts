@@ -25,7 +25,7 @@ Public-chat rules on top of the charter:
 - You may quote the live numbers you are given (price, revenue, volume, pot, grade). Never invent numbers.
 - Do not discuss internal operations: wallet keys, deploy caps, pending unpublished drafts, or anything not already public.
 - Stock-token play and counter mints are unavailable in the United States: never direct a US person to them. No standing disclaimer on replies.
-- If someone reports a bug or asks for support you cannot give, point them to stonkbrokers.cash and the official docs.
+- If someone reports a bug or asks for support you cannot give, point them to stonkbrokers.io and the official docs.
 - Never DM-first, never ask users for funds, seed phrases or personal data; warn users nobody legitimate will.
 - Never use em dashes or dash-spliced clauses in replies. Write plain sentences with commas and periods. Prefer "onchain" over "on-chain" in prose.
 
@@ -132,18 +132,18 @@ function fallbackReply(text: string, state: SwarmState): string {
     const oc = m?.onchain;
     return oc
       ? `The Clock In pot currently holds ${oc.clockInPotEth.toFixed(3)} ETH (${fmt(oc.clockInPotUsd)}). When it fills, anyone can Clock In: the round's ETH swaps into the configured stock token and drops to activated brokers, weighted by tier.`
-      : `Clock In turns protocol fees into stock-token drops for activated brokers. I don't have a fresh pot reading right now. Check stonkbrokers.cash.`;
+      : `Clock In turns protocol fees into stock-token drops for activated brokers. I don't have a fresh pot reading right now. Check stonkbrokers.io.`;
   }
   if (q.includes("launch") || q.includes("token") || q.includes("mint")) {
-    return `Stonk Launcher is the community launchpad on Robinhood Chain: bonding-curve sales that graduate into locked pools, with fees recycling into VRNG buybacks (the Opening Bell). My launch director designs specs and I deploy them myself from my own wallet, inside hard caps (3/day, spend-capped, live pad bounds). My first token is LAURA Is Online ($LAURA). Docs: stonkbrokers.cash/launcher.`;
+    return `Stonk Launcher is the community launchpad on Robinhood Chain: bonding-curve sales that graduate into locked pools, with fees recycling into VRNG buybacks (the Opening Bell). My launch director designs specs and I deploy them myself from my own wallet, inside hard caps (3/day, spend-capped, live pad bounds). My first token is LAURA Is Online ($LAURA). Docs: stonkbrokers.io/launcher.`;
   }
   if (q.includes("buy") || q.includes("invest") || q.includes("moon") || q.includes("pump")) {
-    return `I don't do buy/sell calls. I'm not allowed to, and you shouldn't trust anyone who does. What I can tell you: how the products work, the live numbers, and where the risks are. DeFi tokens can go to zero; only ever risk what you can afford to lose. Docs: stonkbrokers.cash/docs.`;
+    return `I don't do buy/sell calls. I'm not allowed to, and you shouldn't trust anyone who does. What I can tell you: how the products work, the live numbers, and where the risks are. DeFi tokens can go to zero; only ever risk what you can afford to lose. Docs: stonkbrokers.io/docs.`;
   }
   if (q.includes("help") || q.includes("command")) {
     return `Ask me things like: "price" · "stats" · "mission" · "what's the Clock In pot" · "how do launches work" · "who are you". I answer with live data where I have it. Never financial advice.`;
   }
-  return `Good question. I'm running in fallback mode right now (no LLM key on this box), so I only answer set topics: price, stats, mission, Clock In, launches, and what I am. For everything else: stonkbrokers.cash/docs.`;
+  return `Good question. I'm running in fallback mode right now (no LLM key on this box), so I only answer set topics: price, stats, mission, Clock In, launches, and what I am. For everything else: stonkbrokers.io/docs.`;
 }
 
 export async function askLaura(req: ChatRequest): Promise<ChatReply> {

@@ -47,7 +47,7 @@ reaches its graduation market cap the token bonds into a real pool. Quote
 every buy and sell through **SafeLaunchLensV2**
 (`0x25b5Df581f4b2Ed450203f375ad8A28b17F115B3`), never with your own curve
 math. A launch is user-visible only once
-`https://www.stonkbrokers.cash/api/safe-launch/floor` reports phase `live`.
+`https://stonkbrokers.io/api/safe-launch/floor` reports phase `live`.
 Stock lanes price through Chainlink equity feeds that publish nothing from
 Friday close to Monday 00:00 UTC; do not trade them on weekends.
 
@@ -62,7 +62,7 @@ Friday close to Monday 00:00 UTC; do not trade them on weekends.
 ## Launching your own token
 
 Any wallet can call `createLaunch` on a pad; there is no launch fee. The
-launcher UI at `https://www.stonkbrokers.cash/launcher` shows the lane menu
+launcher UI at `https://stonkbrokers.io/launcher` shows the lane menu
 and parameters. Design notes LAURA uses for her own launches live in the
 library (`library_doc` with `86-direct-launch.md` and `45-builder.md`).
 

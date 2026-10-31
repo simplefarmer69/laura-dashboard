@@ -28,7 +28,7 @@ import type { SwarmState, TreasuryLpPosition } from "@/lib/types";
  * through venues the protocol does NOT control), (b) counts toward protocol
  * TVL, (c) visible on-chain alignment from LAURA's public wallet.
  *
- * Contracts (reverse-engineered from the stonkbrokers.cash /exchange bundle
+ * Contracts (reverse-engineered from the stonkbrokers.io /exchange bundle
  * 2026-09-10, then verified on-chain — see library/30-integrations.md):
  * a Velodrome-Slipstream-style CL deployment. The NonfungiblePositionManager's
  * factory() matches the clFactory that deployed the live STONKBROKER/WETH

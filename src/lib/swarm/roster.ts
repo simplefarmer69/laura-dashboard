@@ -6,7 +6,7 @@ export const DEFAULT_SETTINGS: Settings = {
   chainId: 4663,
   llamaSlug: "stonkbrokers",
   projectName: "StonkBrokers",
-  projectSite: "https://www.stonkbrokers.cash",
+  projectSite: "https://stonkbrokers.io",
   /* Continuous operation (operator directive 2026-09-11): the interval is the
      rest gap after a cycle ends, so at ~23-minute cycles this is roughly one
      cycle every 25 minutes around the clock (~55-60/day). The budget is the
@@ -207,7 +207,7 @@ export const DEFAULT_AGENTS: Agent[] = [
     role: "Narrative & long-form",
     objective:
       "Turn product mechanics and live data into clear, memorable content that explains why StonkBrokers matters.",
-    strategy: `Write one X/Twitter thread (5-8 posts, each <= 260 chars, first post must stand alone) and one short article (400-700 words) per cycle. Anchor everything in a concrete mechanic: token-bound wallets, Clock In distributions, the 666,666 $STONKBROKER swap unit, 50% activation burn, 70/30 fee routing, locker fee rails. Use plain language, no hype adjectives, one number per sentence maximum. End with a factual CTA to stonkbrokers.cash.`,
+    strategy: `Write one X/Twitter thread (5-8 posts, each <= 260 chars, first post must stand alone) and one short article (400-700 words) per cycle. Anchor everything in a concrete mechanic: token-bound wallets, Clock In distributions, the 666,666 $STONKBROKER swap unit, 50% activation burn, 70/30 fee routing, locker fee rails. Use plain language, no hype adjectives, one number per sentence maximum. End with a factual CTA to stonkbrokers.io.`,
     strategyVersion: 1,
     versionAdoptedAt: null,
     gradeAtVersionAdoption: null,

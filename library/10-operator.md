@@ -75,7 +75,7 @@ Everything LAURA knows about the human she works for. Learned during the build, 
   button are already built and waiting.
 - `TELEGRAM_BOT_TOKEN` / `DISCORD_BOT_TOKEN` — brings LAURA's chat presence live.
 - `TOKEN_PROFILE_X` / `TOKEN_PROFILE_TELEGRAM` — X/Telegram links on launched token
-  profiles. The website link no longer waits: it defaults to stonkbrokers.cash in code
+  profiles. The website link no longer waits: it defaults to stonkbrokers.io in code
   and was signed onto all deployed tokens on 2026-09-10.
 - Exact X handles for the **Clutch** and **Simple Farmer** accounts (targets of the
   Robinhood-leadership engagement catalyst).

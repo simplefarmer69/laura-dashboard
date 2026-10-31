@@ -1,9 +1,9 @@
 /**
  * Stonk Launcher / Smart Launch V2 integration surface.
- * Addresses and ABI from stonkbrokers.cash/docs ("Trading App Integration");
+ * Addresses and ABI from stonkbrokers.io/docs ("Trading App Integration");
  * ABI vendored at ./StonkSafeLaunchpadV2.abi.json (official download).
  *
- * Lane naming, verified against the live stonkbrokers.cash client bundle
+ * Lane naming, verified against the live stonkbrokers.io client bundle
  * (2026-09-10): the site keys these pads "weth2" / "stonk2". They are the
  * Stonklauncher UI's ACTIVE lanes — the /launcher page's lane menu defaults
  * to the weth2 pad (`XJ.find(e => e.key === "weth2")` in the bundle), and
@@ -53,7 +53,7 @@ export const LAUNCHPAD = {
   factory: "0x80a77001456bc986083678F9a112B1EC2Aa07281",
   chainId: 4663,
   explorer: "https://robinhoodchain.blockscout.com",
-  gridApi: "https://www.stonkbrokers.cash/api/launcher/tokens",
+  gridApi: "https://stonkbrokers.io/api/launcher/tokens",
   /**
    * THE surface the /launcher (Stonklauncher) UI renders its boards from —
    * the client bundle fetches this and filters client-side. A launch is only
@@ -61,7 +61,7 @@ export const LAUNCHPAD = {
    * launches sit as "waiting" and are effectively invisible). Verify against
    * this endpoint, not just tx receipts.
    */
-  floorApi: "https://www.stonkbrokers.cash/api/safe-launch/floor",
+  floorApi: "https://stonkbrokers.io/api/safe-launch/floor",
 } as const;
 
 /**
@@ -351,8 +351,8 @@ export const LAUNCH_CHAINS: Record<LaunchChainKey, LaunchChainInfo> = {
     weth: "0x0Bd7D308f8E1639FAb988df18A8011f41EAcAD73",
     explorer: "https://robinhoodchain.blockscout.com",
     explorerName: "Blockscout",
-    gridApi: "https://www.stonkbrokers.cash/api/launcher/tokens",
-    floorApi: "https://www.stonkbrokers.cash/api/safe-launch/floor",
+    gridApi: "https://stonkbrokers.io/api/launcher/tokens",
+    floorApi: "https://stonkbrokers.io/api/safe-launch/floor",
     bondVenue: "StonkUp CL locker (Slipstream) or Uniswap v3",
   },
   arbitrum: {

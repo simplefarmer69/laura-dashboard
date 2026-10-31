@@ -91,7 +91,7 @@ export const X_WATCH: { username: string; label: string }[] = [
 const X_WATCH_QUERY =
   `(${X_WATCH.map((a) => `from:${a.username}`).join(" OR ")}) -is:retweet -is:reply lang:en`;
 
-const X_SEARCH_QUERY = "$STONKBROKER OR StonkBrokers OR stonkbrokers.cash";
+const X_SEARCH_QUERY = "$STONKBROKER OR StonkBrokers OR stonkbrokers.io";
 
 /**
  * Retail meme-stock conversation (operator directive 2026-09-11): what

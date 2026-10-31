@@ -11,7 +11,7 @@ import { createPublicClient, http } from "viem";
  *  2. Special Projects, counted in FULL: UP, YARD, WALL, MANCER, DERP, STRIKE.
  *     Every DexScreener pair where the token is the base leg.
  *  3. Every Stonk Launcher token, counted in FULL: the official launcher grid
- *     (stonkbrokers.cash/api/launcher/tokens, sorted by volume) lists each
+ *     (stonkbrokers.io/api/launcher/tokens, sorted by volume) lists each
  *     token with its 24h volume, curve trades included. Graduated tokens are
  *     re-read from DexScreener so secondary pools count too; curve-phase
  *     tokens keep the grid number. $LAURA is a launcher token and lands here.
@@ -31,7 +31,7 @@ const RPC_URL = process.env.ROBINHOOD_RPC_URL ?? "https://rpc.mainnet.chain.robi
 const REGISTRY = "0xE8749183Fbf6A657EB58B3a4D3E4B9Cc09560146" as const;
 const LENS = "0x754Bf8479630bbC22aA7b5E9742156ce89dD3D4d" as const;
 const DEX = "https://api.dexscreener.com";
-const LAUNCHER_GRID = "https://www.stonkbrokers.cash/api/launcher/tokens";
+const LAUNCHER_GRID = "https://stonkbrokers.io/api/launcher/tokens";
 const TIMEOUT_MS = 15_000;
 const PAIRS_PER_CALL = 30;
 const TOKENS_PER_CALL = 30;

@@ -58,7 +58,7 @@ const FETCH_USER_AGENT = "Mozilla/5.0 (X11; Linux x86_64) laura-swarm-browser/1.
 /** Preferred, known-good sources (shown to agents as suggestions). Extend with SWARM_BROWSE_ALLOW=a.com,b.org. */
 const DEFAULT_ALLOW = [
   "dexscreener.com",
-  "stonkbrokers.cash",
+  "stonkbrokers.io",
   "stonkbrokers.io",
   "stonkbrokers.wtf",
   "brokertools.info",

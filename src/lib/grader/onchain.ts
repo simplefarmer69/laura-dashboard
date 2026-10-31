@@ -1,6 +1,6 @@
 import type { OnchainReads, Settings } from "@/lib/types";
 
-/** Mainnet contract addresses from stonkbrokers.cash/docs. */
+/** Mainnet contract addresses from stonkbrokers.io/docs. */
 export const CONTRACTS = {
   nftCollection: "0x539cdd042c2f3d93ebc5be7dfff0c79f3b4fabf0",
   ammVault: "0xe302733accf4800146e55fc45b46b4e4ffc032d2",

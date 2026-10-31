@@ -27,7 +27,7 @@ export const TWEET_MAX = 280;
  *
  * laura.stonkbrokers.io was verified blocked on 2026-09-16 (probed against
  * /mcp, /lab and the bare host; it had posted successfully on 2026-09-14, so
- * the block is new). stonkbrokers.io, stonkbrokers.wtf, www.stonkbrokers.cash,
+ * the block is new). stonkbrokers.io, stonkbrokers.wtf, stonkbrokers.io,
  * brokertools.info and github.com all pass. Re-probe and remove the entry once
  * the operator gets the subdomain unblocked.
  */

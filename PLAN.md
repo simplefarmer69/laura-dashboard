@@ -18,7 +18,7 @@ read half of Phase 3; later phases are specified here so they can be built in or
 | Chain | Robinhood Chain, Arbitrum Orbit L2, chain id `4663`, gas in ETH | docs.robinhood.com/chain |
 | Public RPC | `https://rpc.mainnet.chain.robinhood.com` (rate-limited; use Alchemy/QuickNode/dRPC for prod) | same |
 | Explorer | `https://robinhoodchain.blockscout.com` | same |
-| `$STONKBROKER` | `0xe934e36a439c94017b64a3fece66af12099abf50` | stonkbrokers.cash/docs |
+| `$STONKBROKER` | `0xe934e36a439c94017b64a3fece66af12099abf50` | stonkbrokers.io/docs |
 | NFT collection | `0x539cdd042c2f3d93ebc5be7dfff0c79f3b4fabf0` | same |
 | Anvil AMM vault | `0xe302733accf4800146e55fc45b46b4e4ffc032d2` | same |
 | Clock In v2 | `0x1f12fe622c11947f93f53d63f68f7f46b6d081c9` | same |
@@ -102,7 +102,7 @@ morning stamp rather than duplicating it.
 
 Every prompt = **charter** (immutable) + **agent strategy** (versioned, evolvable) + **live context**
 (metrics digest, today's grade with component details, scout brief, that agent's recent
-reviewer decisions, docs excerpt fetched from stonkbrokers.cash/docs).
+reviewer decisions, docs excerpt fetched from stonkbrokers.io/docs).
 
 | Agent | Role | Output per cycle | Grade lever it targets |
 |---|---|---|---|

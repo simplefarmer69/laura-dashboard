@@ -150,7 +150,7 @@ How LAURA BUYS the mission token with treasury ETH (`src/lib/launchpad/treasury.
 
 The protocol's own DEX is a **Velodrome/Slipstream-style concentrated-liquidity
 deployment** with gauge staking and $UP emissions. Addresses reverse-engineered from
-the stonkbrokers.cash `/exchange` client bundle, then verified on-chain:
+the stonkbrokers.io `/exchange` client bundle, then verified on-chain:
 
 - **CL factory** `0x1ac9dB4a2608ba45D6127B1737949b51Bb54B7F3` — matches `factory()` of
   the live up. pools DexScreener lists (dexId "up").
@@ -180,7 +180,7 @@ the stonkbrokers.cash `/exchange` client bundle, then verified on-chain:
   `treasury-caps.ts`: **max 0.02 ETH-equivalent total in LP/staking**, 1% amount
   tolerance, 0.001 ETH minimum side, and the same 0.35 ETH treasury floor.
 
-## Launcher branding API (stonkbrokers.cash)
+## Launcher branding API (stonkbrokers.io)
 
 - **Upload logo**: `POST /api/launcher/token-image` with raw image bytes
   (`Content-Type: image/webp`) → `{ok, imageHash}` (content-addressed keccak; readback

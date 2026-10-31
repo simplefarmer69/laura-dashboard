@@ -72,7 +72,7 @@ the rest are reference data for the library, the agents manifest and MCP.
 `POST /2/tweets` answers 400 "The Tweet contains an invalid URL" for every
 URL on `laura.stonkbrokers.io` — `/mcp`, `/lab` and the bare host alike, with
 or without a scheme. The same probe accepts `stonkbrokers.io`,
-`stonkbrokers.wtf`, `www.stonkbrokers.cash`, `brokertools.info` and
+`stonkbrokers.wtf`, `stonkbrokers.io`, `brokertools.info` and
 `github.com`, and the subdomain posted fine on 2026-09-14, so the block is
 new and specific to it. Posts that must carry a link point at the repo or an
 ecosystem domain until the operator gets it unblocked; `X_BLOCKED_HOSTS` in

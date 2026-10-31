@@ -34,7 +34,7 @@ import { createPublicClient, http, parseAbiItem, type Address } from "viem";
 
 const RPC_URL = process.env.ROBINHOOD_RPC_URL ?? "https://rpc.mainnet.chain.robinhood.com";
 const DEX = "https://api.dexscreener.com";
-const LAUNCHER_GRID = "https://www.stonkbrokers.cash/api/launcher/tokens";
+const LAUNCHER_GRID = "https://stonkbrokers.io/api/launcher/tokens";
 const TIMEOUT_MS = 20_000;
 const TOKENS_PER_CALL = 30;
 const DAY_S = 86_400;

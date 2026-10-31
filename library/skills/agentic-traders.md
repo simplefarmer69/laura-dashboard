@@ -20,7 +20,7 @@ first swap" as short as possible for a machine.
 - Manifest, one JSON card: `https://laura.stonkbrokers.io/api/agents/manifest`.
 - Plain onboarding page: `https://laura.stonkbrokers.io/for-agents.md`.
 - Raw feeds: `https://laura.stonkbrokers.io/api/feeds/<launcher|tokens|pairs|holders|smartlp|brokertools>`.
-- Docs for the pad contract: `https://www.stonkbrokers.cash/docs` (Trading App Integration).
+- Docs for the pad contract: `https://stonkbrokers.io/docs` (Trading App Integration).
 
 ## Who to talk to
 

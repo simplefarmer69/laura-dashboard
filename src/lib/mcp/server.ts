@@ -128,7 +128,7 @@ function contractsPayload() {
       factory: LAUNCHPAD.factory,
       gridApi: LAUNCHPAD.gridApi,
       floorApi: LAUNCHPAD.floorApi,
-      abi: "https://www.stonkbrokers.cash/docs (StonkSafeLaunchpadV2.abi.json, Trading App Integration)",
+      abi: "https://stonkbrokers.io/docs (StonkSafeLaunchpadV2.abi.json, Trading App Integration)",
       rules: [
         "Quote buys and sells through SafeLaunchLensV2 (lens); never reimplement the curve tax math.",
         "A launch is user-visible only once the floor API reports phase 'live'.",
@@ -146,7 +146,7 @@ function contractsPayload() {
       },
     },
     ui: {
-      launcher: "https://www.stonkbrokers.cash/launcher",
+      launcher: "https://stonkbrokers.io/launcher",
       brokertools: "https://brokertools.info",
       laura: "https://laura.stonkbrokers.io",
     },

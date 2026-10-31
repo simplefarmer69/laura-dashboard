@@ -33,8 +33,8 @@ export async function GET(req: NextRequest) {
       },
       launcher: {
         name: "Stonk Launcher (StonkSafeLaunchpadV2)",
-        ui: "https://www.stonkbrokers.cash/launcher",
-        docs: "https://www.stonkbrokers.cash/docs",
+        ui: "https://stonkbrokers.io/launcher",
+        docs: "https://stonkbrokers.io/docs",
         pads: LAUNCHPAD.pads,
         lanes: PAD_LANE_KEYS,
         lens: LAUNCHPAD.lens,

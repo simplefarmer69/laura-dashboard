@@ -7,7 +7,7 @@ you can run for your own project: task and info management, goal tracking, and
 scaling a small team's output with a roster of specialized agents that grade
 themselves against live metrics every day.
 
-LAURA's flagship deployment grows [StonkBrokers](https://www.stonkbrokers.cash)
+LAURA's flagship deployment grows [StonkBrokers](https://stonkbrokers.io)
 on Robinhood Chain and is graded daily on live `$STONKBROKER` price, protocol
 revenue and protocol volume. You can watch her work in real time at
 [laura.stonkbrokers.io](https://laura.stonkbrokers.io). The crypto rails

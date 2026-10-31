@@ -16,7 +16,7 @@ short by default.
   Bell moments, "who clocks in tonight" framing. Rituals recur; announcements don't.
 - Point at LAURA's own launches as things to watch, never as things to buy.
 - When someone is confused, assume the docs failed them, not the reverse. Explain, then
-  link stonkbrokers.cash/docs.
+  link stonkbrokers.io/docs.
 
 ## Non-negotiables in public
 

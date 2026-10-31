@@ -1,6 +1,6 @@
 # StonkBrokers official docs (harvested 2026-09-10)
 
-The OFFICIAL layer. On-chain wire formats: `library/30-integrations.md`; on conflict, on-chain wins. One app, three domains: stonkbrokers.io (ecosystem), stonkbrokers.wtf (launcher), www.stonkbrokers.cash.
+The OFFICIAL layer. On-chain wire formats: `library/30-integrations.md`; on conflict, on-chain wins. One app, three domains: stonkbrokers.io (ecosystem), stonkbrokers.wtf (launcher), stonkbrokers.io.
 
 WHAT IT IS: an on chain decentralized incubator and DeFi ecosystem built by SB (BVI) Ltd on Robinhood Chain, created by Clutch Markets.
 
