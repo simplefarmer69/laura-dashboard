@@ -91,12 +91,37 @@ export const ART_PALETTES = ["emerald", "amber", "crimson", "violet", "cyan", "g
 /**
  * Names the Stonklauncher floor HIDES. The site (and the Telegram deploy
  * bot) fold every launch name+symbol and drop rows containing these needles
- * (house brand + operator names), so a launch carrying one deploys fine but
+ * (house brand + two operator-blocked names), so a launch carrying one deploys fine but
  * is invisible everywhere: no card, no token page, no announcement. Launch
  * 281 "Apes Clock In" (CLKIN, 2026-09-10) burned a deploy exactly this way.
  * Mirror of RESERVED_LAUNCH_NAMES in the stonkbrokers floor code.
  */
 export const RESERVED_LAUNCH_NEEDLES = ["clockin"] as const;
+
+/** [length, FNV-1a 32] of each operator-blocked needle AFTER foldLaunchName.
+ * Stored hashed so the plain names never appear in this public repo. */
+const RESERVED_NEEDLE_HASHES: ReadonlyArray<readonly [number, number]> = [
+  [5, 0x18c80a00],
+  [6, 0x48574b09],
+];
+
+function fnv1a32(s: string): number {
+  let h = 0x811c9dc5;
+  for (let i = 0; i < s.length; i++) {
+    h ^= s.charCodeAt(i);
+    h = Math.imul(h, 0x01000193) >>> 0;
+  }
+  return h;
+}
+
+function containsHashedNeedle(hay: string): boolean {
+  for (const [len, hash] of RESERVED_NEEDLE_HASHES) {
+    for (let i = 0; i + len <= hay.length; i++) {
+      if (fnv1a32(hay.slice(i, i + len)) === hash) return true;
+    }
+  }
+  return false;
+}
 
 /**
  * Compact version of the floor's homoglyph fold. LAURA's specs are ASCII
@@ -128,6 +153,7 @@ export function reservedLaunchNameHit(name: string, symbol: string): string | nu
     const f = foldLaunchName(needle);
     if ((n + s).includes(f) || (s + n).includes(f)) return needle;
   }
+  if (containsHashedNeedle(n + s) || containsHashedNeedle(s + n)) return "operator name";
   return null;
 }
 
